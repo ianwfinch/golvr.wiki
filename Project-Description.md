@@ -1,0 +1,1 @@
+Golvr is a game for VR Headsets on PC, where the player takes 'control' of a guy playing golf. I'm envisioning the gameplay as simple as possible, with an oversize ball and hole, and simple physics.
